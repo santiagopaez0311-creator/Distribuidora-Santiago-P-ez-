@@ -45,9 +45,9 @@ class ProductoController extends Controller
     }
 
     public function destroy(Producto $producto)
-    {
-        $producto->delete();
+{
+    $producto->delete();
 
-        return response()->noContent();
-    }
+    return response('', 204)->header('Content-Type', 'application/json');
+}
 }
